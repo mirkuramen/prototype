@@ -1,0 +1,259 @@
+:root {
+  --bg: #0f1724; /* dark background like the reference */
+  --card: #0b1220;
+  --muted: #94a3b8;
+  --accent: #1f9cf0;
+  --white: #f8fafc;
+  --glass: rgba(255, 255, 255, 0.03);
+}
+
+/* Global */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, Arial;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #071022 70%);
+  color: var(--white);
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 420px;
+  margin: 28px auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search {
+  flex: 1;
+  background: var(--card);
+  padding: 10px 12px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search input {
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: var(--white);
+  width: 100%;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  background: var(--glass);
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+/* Carousel Banner */
+.banner {
+  margin: 18px 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(90deg, #9be7ff22, #a6ffcb22);
+  padding: 18px;
+}
+
+.banner h3 {
+  margin: 0;
+  color: var(--white);
+}
+
+.badge {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Categories */
+.cats {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+  overflow: auto;
+  padding-bottom: 6px;
+}
+
+.cat {
+  min-width: 66px;
+  background: var(--card);
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cat img {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cat small {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Product Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.price {
+  font-weight: 600;
+}
+
+.brand {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Bottom Nav */
+.nav {
+  display: flex;
+  justify-content: space-around;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 10px;
+  background: transparent;
+}
+
+.nav button {
+  background: var(--card);
+  border: 0;
+  color: var(--white);
+  padding: 10px 14px;
+  border-radius: 12px;
+  min-width: 46px;
+}
+
+/* Checkout Panel */
+.panel {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 18px;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 0;
+  background: var(--accent);
+  color: #031021;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* QR & Receipt */
+.qr-wrap {
+  text-align: center;
+  padding: 18px;
+}
+
+.qr {
+  width: 220px;
+  height: 220px;
+  background: linear-gradient(180deg, #fff, #eee);
+  display: inline-block;
+  border-radius: 12px;
+}
+
+.receipt .items {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.receipt img {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Utilities */
+.muted {
+  color: var(--muted);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .app {
+    padding: 12px;
+  }
+}
